@@ -1,0 +1,59 @@
+// filepath: c:\Users\reolo\OneDrive\Desktop\Ticket Raiser\.gitignore
+# Virtual environments
+env/
+.venv/
+ENV/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+static/
+uploads/
+# migrations (optional - uncomment to ignore)
+# */migrations/*.py
+# */migrations/*.pyc
+
+# Environment / credentials
+.env
+.env.*.local
+*.pem
+*.key
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Testing / coverage
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Packaging
+dist/
+build/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# OneDrive / Windows temporary files
+~$*
+*.lnk
+
+# Node (if present)
+node_modules/
+npm-debug.log
